@@ -1,0 +1,385 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 0.3rem;
+}
+.n-right,
+.n-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+.n-right,
+.search-bar,
+.search {
+  width: 100%;
+}
+.search-bar,
+.address {
+  display: flex;
+  background-color: #f8f8f8;
+  padding: 0.6rem;
+  border-radius: 5px;
+  gap: 1rem;
+  color: #cccccc;
+}
+.search {
+  background-color: transparent;
+  border: none;
+  outline: 0;
+}
+.search:hover {
+  color: #4a201f;
+}
+.address input {
+  background-color: transparent;
+  border: #cccccc;
+  outline: 0;
+}
+.cart,
+.login {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #fedc00;
+  padding: 0.7rem 1rem;
+  border-radius: 5px;
+}
+.iconmenu {
+  font-size: 2rem;
+  color: #ef5b22;
+}
+.hero-section {
+  background-image: url("https://cheezious.com/_next/image?url=https%3A%2F%2Fs3-ap-southeast-1.amazonaws.com%2Fprod-cheezious-content%2Fbanners%2Fwebsite%2F1779555839100-Cheezious%20-%20Bahria%20Town%20KV%20Web%20Banner%20copy.jpg.jpeg&w=3840&q=75");
+  height: 70vh;
+  background-size: 100% 100%;
+}
+.color-line {
+  height: 45px;
+  background-color: #ee5622;
+}
+.shop,
+.human {
+  color: #4a201f;
+}
+h5 {
+  font-weight: bold;
+}
+.delivery-section {
+  display: none;
+}
+@media (max-width: 500px) {
+  .search-bar,
+  .address,
+  h5 {
+    display: none;
+  }
+  .hero-section {
+    height: 15vh;
+  }
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 0.3rem;
+    align-items: center;
+    height: 10vh;
+  }
+  .shop,
+  .human {
+    display: flex;
+    color: #ef5b22;
+    padding: 8px;
+    font-size: xx-large;
+  }
+  .cart,
+  .login {
+    display: flex;
+    background-color: transparent;
+    gap: 0;
+    padding: 0;
+  }
+  .delivery-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+  }
+
+  .location-badge {
+    background-color: #ffd400;
+    color: #ef5b22;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+  }
+
+  .delivery-text {
+    font-weight: 700;
+    font-size: 16px;
+    color: #111111;
+  }
+}
+
+/* navbar and herosection ki styling ho ge hia */
+
+.explore {
+  width: 70%;
+  margin: auto;
+  padding: 2rem;
+}
+
+.e-bottom {
+  display: flex;
+  gap: 2rem;
+}
+
+.e-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.e-card {
+  border: 2px solid #f6c729;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  padding: 1rem;
+}
+
+.view-all {
+  color: orangered;
+}
+.e-bottom {
+  position: relative;
+}
+
+.arrow-icons {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  background-color: white;
+  justify-content: center;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  align-items: center;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.arrow-icons:hover {
+  background-color: orangered;
+  color: white;
+}
+
+.right {
+  right: -20px;
+  transform: translateY(-50%);
+  top: 50%;
+}
+
+.left {
+  left: -20px;
+  transform: translateY(-50%);
+  top: 50%;
+}
+@media (max-width: 500px) {
+  .e-bottom {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .e-bottom i {
+    display: none;
+  }
+  .e-card {
+    width: 200px;
+    height: 150px;
+  }
+}
+/* e-card complete ho geya hia */
+
+.flavours {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  font-size: larger;
+  margin-top: 3rem;
+}
+.flavours h3 {
+  justify-content: center;
+  margin-top: 2rem;
+}
+@media (max-width: 500px) {
+  .flavours {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+  }
+  .f-card1 br {
+    display: none;
+  }
+}
+/* flavor complete ho geya hia */
+.mobile {
+  background-image: url("https://cheezious.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmobileapp.136ee6c2.png&w=3840&q=75");
+  height: 80vh;
+  background-size: 100% 100%;
+  margin: 2rem auto;
+  position: relative;
+  width: 80%;
+}
+
+.content {
+  position: absolute;
+  bottom: 5%;
+  right: 10%;
+  font-size: x-large;
+}
+
+.content p {
+  margin: 1rem 0;
+}
+.content1 {
+  display: none;
+}
+@media (max-width: 500px) {
+  .app {
+    display: flex;
+    background-image: url(https://cheezious.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmobile.b53e6af2.png&w=828&q=75);
+    flex-direction: column;
+    height: 80vh;
+    background-size: 100% 100%;
+    margin: 2rem auto;
+    position: relative;
+    width: 90%;
+  }
+  .mobile {
+    background-image: none;
+    flex-direction: column;
+  }
+  .content {
+    display: none;
+  }
+  .content1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 80%;
+  }
+}
+/* footer process start */
+.blogs {
+  display: flex;
+  justify-content: space-between;
+  width: 70%;
+  margin: auto;
+  margin-top: 2rem;
+}
+
+.form-section {
+  background-image: url("https://cheezious.com/_next/static/media/offer.1a1809b0.svg");
+  height: 80vh;
+  margin-top: 3rem;
+  background-size: cover;
+  position: relative;
+}
+
+.f-content h2 {
+  color: orangered;
+  font-size: 2rem;
+}
+
+.f-content p {
+  font-size: 1.5rem;
+}
+
+.f-content input {
+  padding: 1rem;
+  width: 100%;
+  border: 1px solid lightgray;
+  outline: 0;
+  border-radius: 10px;
+}
+
+.subscribe {
+  padding: 0.7rem 1rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  border: none;
+  background: linear-gradient(to right, yellow, orange);
+  margin-top: 1rem;
+  border-radius: 10px;
+}
+
+.subscribe:hover {
+  background: gray;
+  color: white;
+}
+
+.footer {
+  padding: 2rem;
+  text-align: center;
+}
+
+.f-content {
+  position: absolute;
+  top: 30%;
+  left: 20%;
+}
+@media (max-width: 500px) {
+  .blogs {
+    margin-top: 5rem;
+  }
+  .form-section {
+    background-image: none;
+    height: 50vh;
+    margin-top: 0.2rem;
+  }
+  .f-content input {
+    padding: 1.5rem;
+    width: 80%;
+    border: 1px solid lightgray;
+    outline: 0;
+    border-radius: 10px;
+  }
+}
+/* footer complete */
+
+/* order start */
+.order {
+  padding: 0.8rem 1rem;
+  border: none;
+  position: fixed;
+  bottom: 5%;
+  right: 2%;
+  z-index: 333;
+  border-radius: 5px;
+  background-color: orangered;
+  color: white;
+  font-weight: bold;
+}
